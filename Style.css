@@ -1,0 +1,31 @@
+/*global selector*/
+*{
+   font-size: 30px; 
+   font-weight: 500;
+   font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   
+}
+
+h3{
+    color:blueviolet;
+}
+
+h4{
+    color:rgb(255, 11, 11);
+}
+
+.myclass{
+    color:aqua;
+}
+
+#myid{
+    color:black;
+}
+h5,p{
+    color:brown;
+}
+hr{
+    height: 67px;
+    color: chartreuse;
+    background-color: chartreuse;
+}
